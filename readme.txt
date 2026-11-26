@@ -69,6 +69,12 @@ Yes. Posts and pages already imported (matched by their old address) and images 
 
 It is unpacked into a temporary folder under wp-content/uploads/decamp-import with a random name, and the ZIP is deleted right away. The export file is deleted as soon as it has been read: the posts and pages waiting to be imported are kept in the database, not in files. The folder, which then only holds images and files for your media library, is deleted as soon as the import finishes, or when you start over or uninstall the plugin. Your imported content stays.
 
+== Screenshots ==
+
+1. Tools → Import → Decamp: upload the ZIP that Decamp gave you, without unzipping it.
+2. The summary when the import finishes: posts, pages, comments and the files added to the media library.
+3. The imported posts, with their original dates, categories, tags and comments.
+
 == Changelog ==
 
 = 1.0.0 =
