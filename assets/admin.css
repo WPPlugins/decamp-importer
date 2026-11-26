@@ -1,0 +1,7 @@
+.decamp-importer .decamp-lead { max-width: 46em; font-size: 14px; }
+.decamp-importer .decamp-box { max-width: 46em; margin: 1em 0; padding: 1em 1.25em; background: #fff; border: 1px solid #c3c4c7; }
+.decamp-importer .decamp-label { display: block; font-weight: 600; margin-bottom: .5em; }
+.decamp-importer progress { width: 100%; height: 1.25em; }
+.decamp-importer .decamp-errors { max-height: 16em; overflow: auto; padding-left: 1.5em; list-style: disc; word-break: break-word; }
+.decamp-importer h2 { margin-top: 1.5em; }
+.decamp-importer .decamp-box h2 { margin-top: 0; }
